@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Form | ABES Engineering College Housing</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- External Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-text">ABES Engineering College</div>
+        <a href="index.html">← Back to Home</a>
+    </header>
+
+    <section class="booking-section">
+        <div class="form-wrapper">
+            <form id="bookingForm">
+                <h2>Housing Application</h2>
+                <p style="text-align: center; margin-bottom: 30px; font-size: 14px; color: #555;">Please complete the form below to request a room.</p>
+
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" id="name" placeholder="Student Name" required>
+                </div>
+                
+                <div class="input-group">
+                    <label>Roll Number</label>
+                    <input type="text" id="rollno" placeholder="e.g. 2024-CS-01" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Hostel Type</label>
+                    <select id="hostelType" onchange="updateFormBlocks()">
+                        <option value="">-- Select Residence Type --</option>
+                        <option value="boys">Boys Residence</option>
+                        <option value="girls">Girls Residence</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Select Block</label>
+                    <select id="blockSelect" onchange="updateRoomTypes()">
+                        <option value="">-- Select Type First --</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Room Configuration</label>
+                    <select id="roomSelect">
+                        <option value="">-- Select Block First --</option>
+                    </select>
+                </div>
+
+                <button type="button" class="btn-submit" onclick="submitForm()">Submit Application</button>
+
+                <!-- Success Message Container -->
+                <div id="success-msg">
+                    <strong>Application Received!</strong><br>
+                    We will contact you shortly.
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 ABES Engineering College Hostel Management System.</p>
+    </footer>
+
+    <!-- External Logic -->
+    <script src="script.js"></script>
+</body>
+</html>

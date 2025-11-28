@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Housing | Official Portal</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Open+Sans:wght@400;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- External Styles -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Inline style for the medical table section -->
+    <style>
+        .medical-section { padding: 40px 10%; background: white; border-top: 1px solid #eee; }
+        .medical-grid { display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; margin-top: 20px; }
+        .medical-card { flex: 1; min-width: 300px; background: #f9f9f9; padding: 25px; border-radius: 4px; border-left: 4px solid #1e3a5f; }
+        .medical-card h3 { font-family: 'Merriweather', serif; color: #1e3a5f; margin-bottom: 15px; }
+        .medical-list p { margin-bottom: 8px; font-size: 14px; }
+        .highlight { font-weight: bold; color: #a51c30; }
+        .tag-blue { background: #e3f2fd; color: #0d47a1; padding: 2px 6px; border-radius: 3px; font-size: 12px; font-weight: bold; }
+        
+        /* Smooth scroll offset */
+        html { scroll-behavior: smooth; }
+        section[id] { scroll-margin-top: 20px; }
+        
+        /* Tag style helper for static HTML */
+        .fac-tag { background:#eee; padding:3px 6px; font-size:11px; border-radius:3px; margin-right:5px; display:inline-block; margin-bottom:4px; }
+
+        /* --- INTERACTION LOGIC (No JS) --- */
+        /* By default, hide the containers */
+        .container { display: none; }
+        
+        /* Only show the container when it is the target of the URL (clicked) */
+        .container:target { 
+            display: block; 
+            animation: fadeIn 0.6s ease;
+        }
+
+        /* Simple fade-in animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-left">
+            <!-- REPLACED CCH LOGO WITH IMAGE -->
+            <img src="logoabes.png" alt="ABES Logo" style="height: 50px; margin-right: 15px;">
+            
+            <div class="logo-text">ABES Engineering College<span>HOUSING SYSTEM</span></div>
+        </div>
+        <div class="header-right">
+            <div class="nav-top">
+                
+                
+                <a href="application.html">Sign In / Register</a>
+            </div>
+            <div class="nav-bottom">
+                
+                <a href="https://abes.edu.in/myassets/footer/6.pdf" target="_blank">Resident Information</a>
+                <a href="#">Community & Events</a>
+                <!-- Updated Link to target #services -->
+                <a href="#services">Housing Services</a>
+                
+            </div>
+        </div>
+    </header>
+
+    
+
+    <!-- SELECTION -->
+    <div class="selection-container">
+        <!-- Changed to anchor links for non-js navigation -->
+        <a href="#boys" class="select-card" style="text-decoration:none; color:inherit;">
+            <h3>Boys Residence</h3>
+            <p>View 5 Blocks • Single/Double/Triple Seater</p>
+        </a>
+        <a href="#girls" class="select-card" style="text-decoration:none; color:inherit;">
+            <h3>Girls Residence</h3>
+            <p>View 3 Blocks • Safe & Secure • Modern Wing</p>
+        </a>
+    </div>
+
+    <!-- BOYS HOSTEL SECTION (Static) -->
+    <!-- Removed 'visible' class so it is hidden by default -->
+    <section id="boys" class="container">
+        <h2 style="font-family: 'Merriweather', serif;">Boys Hostel Accommodations</h2>
+        <div class="room-grid">
+            
+            <!-- Vivekanand Bhavan -->
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=500&q=80" alt="Hostel Room">
+                <div class="card-content">
+                    <h3>Vivekanand Bhavan (VKB)</h3>
+                    <p style="font-size:13px; color:#555; margin-bottom:10px;">Boys Hostel. Single, Double & Triple seated rooms available.</p>
+                    <div style="margin-bottom:10px;">
+                        <span class="fac-tag">Bed, Table, Chair</span>
+                        <span class="fac-tag">Internet</span>
+                        <span class="fac-tag">Hot Water</span>
+                    </div>
+                    <span class="status-badge">Available</span>
+                </div>
+            </div>
+
+            <!-- Ramakrishna Bhavan -->
+            <div class="room-card">
+                <img src="img1.jpeg" alt="Hostel Room">
+                <div class="card-content">
+                    <h3>Ramakrishna Bhavan (RKB)</h3>
+                    <p style="font-size:13px; color:#555; margin-bottom:10px;">Boys Hostel. Spacious rooms with necessary amenities.</p>
+                    <div style="margin-bottom:10px;">
+                        <span class="fac-tag">Electricity</span>
+                        <span class="fac-tag">Almirah</span>
+                        <span class="fac-tag">Internet</span>
+                    </div>
+                    <span class="status-badge">Available</span>
+                </div>
+            </div>
+
+            <!-- Dayanand Bhavan -->
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=500&q=80" alt="Hostel Room">
+                <div class="card-content">
+                    <h3>Dayanand Bhavan (DNB)</h3>
+                    <p style="font-size:13px; color:#555; margin-bottom:10px;">Boys Hostel. Located near the sports complex.</p>
+                    <div style="margin-bottom:10px;">
+                        <span class="fac-tag">Hot Water</span>
+                        <span class="fac-tag">Bed, Table</span>
+                        <span class="fac-tag">24/7 Power</span>
+                    </div>
+                    <span class="status-badge">Available</span>
+                </div>
+            </div>
+
+            <!-- Chanakya Bhavan -->
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?w=500&q=80" alt="Hostel Room">
+                <div class="card-content">
+                    <h3>Chanakya Bhavan (CKB)</h3>
+                    <p style="font-size:13px; color:#555; margin-bottom:10px;">Boys Hostel. Quiet environment for study.</p>
+                    <div style="margin-bottom:10px;">
+                        <span class="fac-tag">Internet</span>
+                        <span class="fac-tag">Almirah</span>
+                        <span class="fac-tag">Hot Water</span>
+                    </div>
+                    <span class="status-badge" style="color:orange;">Limited</span>
+                </div>
+            </div>
+
+            <!-- Aurobindo Bhavan -->
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=500&q=80" alt="Hostel Room">
+                <div class="card-content">
+                    <h3>Aurobindo Bhavan (ABB)</h3>
+                    <p style="font-size:13px; color:#555; margin-bottom:10px;">Boys Hostel. Premium facilities available.</p>
+                    <div style="margin-bottom:10px;">
+                        <span class="fac-tag">Internet</span>
+                        <span class="fac-tag">Hot Water</span>
+                        <span class="fac-tag">Power Backup</span>
+                    </div>
+                    <span class="status-badge" style="color:red;">Full</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- GIRLS HOSTEL SECTION (Static) -->
+    <!-- Removed 'visible' class so it is hidden by default -->
+    <section id="girls" class="container" style="border-top: 1px solid #eee;">
+        <h2 style="font-family: 'Merriweather', serif;">Girls Hostel Accommodations</h2>
+        <div class="room-grid">
+            
+            <!-- Vidushi Bhavan -->
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=500&q=80" alt="Hostel Room">
+                <div class="card-content">
+                    <h3>Vidushi Bhavan (Block A)</h3>
+                    <p style="font-size:13px; color:#555; margin-bottom:10px;">Girls Hostel. Safe and secure environment.</p>
+                    <div style="margin-bottom:10px;">
+                        <span class="fac-tag">Bed, Table, Chair</span>
+                        <span class="fac-tag">Internet</span>
+                        <span class="fac-tag">Hot Water</span>
+                    </div>
+                    <span class="status-badge">Available</span>
+                </div>
+            </div>
+
+            <!-- Block B -->
+            <div class="room-card">
+                <img src="img2.jpeg" alt="Hostel Room">
+                <div class="card-content">
+                    <h3>Block B</h3>
+                    <p style="font-size:13px; color:#555; margin-bottom:10px;">Girls Hostel. Central courtyard view.</p>
+                    <div style="margin-bottom:10px;">
+                        <span class="fac-tag">Almirah</span>
+                        <span class="fac-tag">Electricity</span>
+                        <span class="fac-tag">Internet</span>
+                    </div>
+                    <span class="status-badge">Available</span>
+                </div>
+            </div>
+
+            <!-- Block C -->
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?w=500&q=80" alt="Hostel Room">
+                <div class="card-content">
+                    <h3>Block C</h3>
+                    <p style="font-size:13px; color:#555; margin-bottom:10px;">Girls Hostel. Newly renovated wing.</p>
+                    <div style="margin-bottom:10px;">
+                        <span class="fac-tag">Attached Bath</span>
+                        <span class="fac-tag">Hot Water</span>
+                        <span class="fac-tag">Internet</span>
+                    </div>
+                    <span class="status-badge" style="color:orange;">Limited</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- MEDICAL & FACILITIES SECTION -->
+    <!-- Added ID here for navigation -->
+    <section id="services" class="medical-section">
+        <h2 style="font-family: 'Merriweather', serif; color: #333;">Essential Services & Facilities</h2>
+        <div class="medical-grid">
+            
+            <!-- Facilities Info -->
+            <div class="medical-card">
+                <h3>Hostel Facilities</h3>
+                <div class="medical-list">
+                    <p>✔ <strong>Rooms:</strong> Single, Double, Triple, Four & Five seated options.</p>
+                    <p>✔ <strong>Furniture:</strong> Bed, Table, Chair, and Almirah provided.</p>
+                    <p>✔ <strong>Utilities:</strong> 24/7 Electricity & Internet access.</p>
+                    <p>✔ <strong>Winter Comfort:</strong> Hot water available for bathing.</p>
+                </div>
+            </div>
+
+            <!-- Medical Info -->
+            <div class="medical-card" style="border-left-color: #a51c30;">
+                <h3>Medical & Emergency</h3>
+                <div class="medical-list">
+                    <p><strong>Empanelled Hospitals:</strong></p>
+                    <p style="margin-left: 10px;">• Sarvodaya Hospital : 0120-2701694</p>
+                    <p style="margin-left: 10px;">• Vrindavan Hospital : 09643401882</p>
+                    <hr style="margin: 10px 0; border: 0; border-top: 1px solid #ddd;">
+                    <p><strong>Emergency Nos:</strong> Fire: <span class="highlight" >101</span> | Police: <span class="highlight">100</span></p>
+                    <p style="margin-top:10px; font-size: 13px; color: #555;">
+                        <em>*Doctor available in campus during working days from 10:00 AM till 2:00 PM.</em>
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <h2>Ready to Apply?</h2>
+        <p style="margin-top:10px;">Secure your accommodation for the upcoming academic year.</p>
+        <a href="application.html" class="btn-large-apply">Start Application</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-columns">
+            <div class="footer-col">
+                <div style="display:flex; align-items:center; margin-bottom:20px;">
+                    
+                    <div style="font-family:'Merriweather',serif; font-size:18px; color:#333;">ABES Hostel System</div>
+                </div>
+                <p>ABES Engineering College Housing ensures safe and convenient living.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Get In Touch</h4>
+                <p>ABES Engineering College
+                <p>NH-09, 19th KM Stone<br>Delhi-Meerut Highway<br>Ghaziabad, PIN-201009</p>
+                
+                <a href="#" style="font-weight: bold; ">Contact Our Offices</a>
+            </div>
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="https://abes.edu.in/myassets/footer/6.pdf" target="_blank">Resident Information</a></li>
+                    <li><a href="#">Community & Events</a></li>
+                    <li><a href="application.html">Apply ↗</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>More Services</h4>
+                <ul>
+                    <li><a href="#">College Real Estate ↗</a></li>
+                    <li><a href="#">Campus Services ↗</a></li>
+                    <li><a href="#">Transportation ↗</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2025 ABES Engineering College Hostel Management System.</div>
+    </footer>
+    
+    <!-- No Script tag needed anymore -->
+</body>
+</html>
